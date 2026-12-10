@@ -6,7 +6,7 @@
 
 One sentence on how AgentQuest can get more badge mints and more daily check-ins:
 
-> Let each badge holder give one friend a locked badge that becomes mintable once they both check in seven days in a row, so every holder recruits a new minter and neither friend wants to be the one who breaks the streak.
+> Let each badge holder give one friend a locked badge, mintable once both check in seven days in a row on a streak shown on both profiles, so every holder recruits a new minter and neither friend wants to be the one who breaks it.
 
 ## Run
 
